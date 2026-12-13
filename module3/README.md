@@ -22,3 +22,5 @@ Colossus Airlines operates one aircraft with 128 seats across four daily flights
 ## Screenshots
 <!-- Add screenshots or a link to your screen recording showing inputs and outputs for menus, assignments, deletions, and aborts. -->
 <img width="1750" height="1546" alt="image" src="https://github.com/user-attachments/assets/26cc3c00-0542-47fe-a0c3-674402e93156" />
+<img width="1750" height="1544" alt="image" src="https://github.com/user-attachments/assets/99e21190-3228-4196-b8ab-d545dcc94da8" />
+
