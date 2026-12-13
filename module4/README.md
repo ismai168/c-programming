@@ -23,3 +23,8 @@ Add screenshots or a screen-recording link showing:
 1. Initial run creating bookings and saving to `reservations.dat`.
 2. Restarting the program and viewing previously saved reservations loaded from disk.
 3. Cancelling a reservation and verifying the updated state persists across another restart.
+4. <img width="1753" height="1542" alt="image" src="https://github.com/user-attachments/assets/e4b70bb6-e497-4720-9620-2bfe565cc983" />
+<img width="1756" height="1551" alt="image" src="https://github.com/user-attachments/assets/27f8ffb9-fcc4-46aa-b842-c361364aa3f4" />
+<img width="1734" height="1543" alt="image" src="https://github.com/user-attachments/assets/a2e1f735-2495-42f4-b833-aac37b076d37" />
+
+
